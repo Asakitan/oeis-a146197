@@ -3,16 +3,16 @@ message: "Cite this public proof using the versioned report below."
 title: 'An empty-gap compression proof for six nonisolated grid cells'
 authors:
   - family-names: "Chain.Ren"
-version: "1.0.0"
+version: "1.0.1"
 date-released: '2026-11-27'
 license: MIT
-url: https://github.com/Asakitan/oeis-a146197/releases/tag/proof-v1.0.0
+url: https://github.com/Asakitan/oeis-a146197/releases/tag/proof-v1.0.1
 repository-code: https://github.com/Asakitan/oeis-a146197
 preferred-citation:
   type: report
   title: 'An empty-gap compression proof for six nonisolated grid cells'
   authors:
     - family-names: "Chain.Ren"
-  version: "1.0.0"
+  version: "1.0.1"
   year: 2026
-  url: https://github.com/Asakitan/oeis-a146197/blob/proof-v1.0.0/PROOF.md
+  url: https://github.com/Asakitan/oeis-a146197/blob/proof-v1.0.1/PROOF.md

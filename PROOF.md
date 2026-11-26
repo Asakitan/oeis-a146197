@@ -1,6 +1,6 @@
 # 六个非孤立格与无孤立空格：压缩网格计数
 
-**署名：** Chain.Ren · 独立研究 · [proof-v1.0.0](https://github.com/Asakitan/oeis-a146197/releases/tag/proof-v1.0.0) · 2026-11-27（Australia/Sydney）
+**署名：** Chain.Ren · 独立研究 · [proof-v1.0.1](https://github.com/Asakitan/oeis-a146197/releases/tag/proof-v1.0.1) · 2026-11-27（Australia/Sydney）
 
 OpenAI Codex 实质参与了推导、写作和整数复核。
 
